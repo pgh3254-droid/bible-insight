@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bible-insight-v14';
+const CACHE_NAME = 'bible-insight-v15';
 const ASSETS = [
   './',
   './index.html',
